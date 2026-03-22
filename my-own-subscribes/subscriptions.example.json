@@ -1,0 +1,40 @@
+{
+  "subscriptions": [
+    {
+      "id": "anthropic-research",
+      "label": "Anthropic Research",
+      "url": "https://www.anthropic.com/research",
+      "type": "anthropic_research",
+      "enabled": true
+    },
+    {
+      "id": "deepmind-blog",
+      "label": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/",
+      "type": "deepmind_blog",
+      "enabled": true
+    },
+    {
+      "id": "google-devblog",
+      "label": "Google Developers Blog",
+      "url": "https://developers.googleblog.com/feeds/posts/default?alt=rss",
+      "type": "rss_feed",
+      "enabled": true
+    },
+    {
+      "id": "openai-research",
+      "label": "OpenAI Research",
+      "url": "https://openai.com/news/rss.xml",
+      "type": "rss_feed",
+      "rss_category_filter": "Research",
+      "enabled": true
+    },
+    {
+      "id": "cursor-blog",
+      "label": "Cursor Blog",
+      "url": "https://www.cursor.com/blog",
+      "type": "cursor_blog",
+      "enabled": true
+    }
+  ]
+}
