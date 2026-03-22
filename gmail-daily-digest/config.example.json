@@ -1,0 +1,45 @@
+{
+  "oauth": {
+    "clientId": "YOUR_CLIENT_ID.apps.googleusercontent.com",
+    "clientSecret": "YOUR_CLIENT_SECRET"
+  },
+  "timezone": "Asia/Seoul",
+  "telegram": {
+    "botToken": "YOUR_BOT_TOKEN",
+    "userId": "YOUR_CHAT_ID",
+    "parseMode": "HTML"
+  },
+  "ollama": {
+    "backend": "ollama",
+    "baseUrl": "http://127.0.0.1:11434",
+    "model": "llama3.2",
+    "maxUserCharsPerRequest": 120000,
+    "requestTimeoutSeconds": 600,
+    "parallelAccounts": 4
+  },
+  "cursorAgent": {
+    "agentTimeoutSeconds": 600
+  },
+  "accounts": [
+    {
+      "label": "개인",
+      "tokenFile": "tokens/personal.json"
+    },
+    {
+      "label": "회사",
+      "tokenFile": "tokens/work.json",
+      "filter": {
+        "queryExtra": "in:inbox -category:promotions",
+        "maxPerAccount": 500
+      }
+    }
+  ],
+  "filter": {
+    "mode": "unread_unlabeled",
+    "days": 1,
+    "queryExtra": "in:inbox",
+    "analyzedLabel": "analyzed",
+    "applyAnalyzedLabel": true,
+    "maxPerAccount": 250
+  }
+}

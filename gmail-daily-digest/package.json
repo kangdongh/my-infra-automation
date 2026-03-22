@@ -1,0 +1,15 @@
+{
+  "name": "gmail-daily-digest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gmail 24h digest (KST 9→9) → Ollama 요약 → Telegram",
+  "scripts": {
+    "auth": "node auth.mjs",
+    "run": "node run-digest.mjs",
+    "dry-run": "node run-digest.mjs --dry-run"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  }
+}
