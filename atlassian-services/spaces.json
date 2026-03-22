@@ -1,0 +1,33 @@
+[
+  {
+    "key": "CT",
+    "name": "Core Team",
+    "description": "Core Team 스페이스"
+  },
+  {
+    "key": "RND",
+    "name": "Research & Development",
+    "description": "Research & Development 스페이스",
+    "brief": false
+  },
+  {
+    "key": "DSP",
+    "name": "DN SoC Projects",
+    "description": "DN SoC Projects 스페이스"
+  },
+  {
+    "key": "DIL",
+    "name": "DN IP Library",
+    "description": "DN IP Library 스페이스"
+  },
+  {
+    "key": "ST",
+    "name": "SoC",
+    "description": "SoC Team 스페이스"
+  },
+  {
+    "key": "APT",
+    "name": "Applied Product Team",
+    "description": "Applied Product Team 스페이스"
+  }
+]

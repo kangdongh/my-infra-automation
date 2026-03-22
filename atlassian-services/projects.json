@@ -1,0 +1,43 @@
+[
+  {
+    "key": "SHDEV",
+    "name": "Seahorse Dev",
+    "description": "Seahorse Development Project"
+  },
+  {
+    "key": "VT",
+    "name": "VDPU TF",
+    "description": "VDPU Taskforce Project",
+    "brief": false
+  },
+  {
+    "key": "VP",
+    "name": "Vector Platform",
+    "description": "Vector Platform Team Project"
+  },
+  {
+    "key": "SS",
+    "name": "System Software",
+    "description": "System Software Team Project"
+  },
+  {
+    "key": "ST",
+    "name": "SoC Task Project",
+    "description": "System Verification Team Project"
+  },
+  {
+    "key": "SOC",
+    "name": "SoC Project Management",
+    "description": "SoC Project Management Project"
+  },
+  {
+    "key": "CA",
+    "name": "Core Architecture",
+    "description": "Core Architecture Team Project"
+  },
+  {
+    "key": "OPT",
+    "name": "Optimization",
+    "description": "Optimization Team Project"
+  }
+]

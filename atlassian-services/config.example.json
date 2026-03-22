@@ -1,0 +1,25 @@
+{
+  "atlassian": {
+    "baseUrl": "https://YOUR_DOMAIN.atlassian.net",
+    "email": "your@email.com",
+    "apiToken": "YOUR_ATLASSIAN_API_TOKEN"
+  },
+  "telegram": {
+    "botToken": "YOUR_BOT_TOKEN",
+    "userId": "YOUR_CHAT_ID",
+    "parseMode": "HTML"
+  },
+  "ollama": {
+    "backend": "ollama",
+    "baseUrl": "http://127.0.0.1:11434",
+    "model": "auto",
+    "maxUserCharsPerRequest": 120000,
+    "requestTimeoutSeconds": 600,
+    "parallelSummaries": 1
+  },
+  "cursorAgent": {
+    "agentTimeoutSeconds": 600
+  },
+  "timezone": "Asia/Seoul",
+  "confluenceContentTypes": ["page"]
+}
